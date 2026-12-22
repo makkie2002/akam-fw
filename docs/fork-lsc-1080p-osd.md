@@ -107,6 +107,13 @@ backup in place. Partition map (`/proc/mtd`): UBOOT, ENV, ENVBK, DTB,
 KERNEL, ROOTFS, CONFIG, APP (`mtd7`, 5 MiB, the only partition written by
 every procedure below).
 
+The first-boot SD card for a precompiled image (steps 1–2 combined) can be
+prepared with `tools/flash_stock.py` (stdlib-only Python): it downloads and
+pin-verifies the toolkit, applies the first-boot configuration, and adds
+the image, `flash_tool`, the flash scripts and your stock `mtdblock7.bin`.
+Insert the card, power on, and let the camera flash itself; see the
+script's `--help` for the exact arguments.
+
 ### 1. First conversion: stock → Akam (SD toolkit autoflash)
 
 The SD toolkit (`leo_autoflash`) boots its own environment from the card,
