@@ -10,9 +10,11 @@ setup currently running on the camera, not an upstream contribution.
 
 | Branch | Content | Status |
 |---|---|---|
-| `feat/mqtt-mic-switch` | OSD overlay + HA entities for it + Microphone HA switch | **Flashed on the camera** (image below) |
-| `feat/osd-timestamp` | OSD overlay + HA entities (without the Microphone switch) | Kept as the smaller upstream-shaped variant |
-| `feat/osd-webgui` | Earlier combined experiment: OSD in four corners, web settings GUI (port 8080), `night.ir_led=on` | Not flashed; reference only |
+| `feat/mqtt-mic-switch` | OSD overlay + HA entities for it + Microphone HA switch | **Flashed on the camera** (image below); this fork's default branch |
+
+Earlier experiments (OSD in four corners, a web settings GUI on port 8080,
+`night.ir_led=on`, and the same OSD without the Microphone switch) were
+removed from this fork; they are not part of the current firmware.
 
 ## Features
 
