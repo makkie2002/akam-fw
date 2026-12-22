@@ -17,7 +17,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-#define MQTT_HA_MAX_ENT 32
+#define MQTT_HA_MAX_ENT 40
 #define MQTT_HA_VAL_MAX 24          /* longest published state text, with the NUL */
 #define MQTT_HA_PAYLOAD_MAX 1024    /* longest discovery document the builder may produce */
 #define MQTT_HA_TOPIC_MAX 160

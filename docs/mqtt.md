@@ -74,6 +74,7 @@ integration's device when both are used). The MAC is part of the discovery messa
 | Speaker volume | number | `audio.out_volume` | 0 to 100 |
 | Brightness, Contrast, Saturation, Sharpness | number | `isp.*` | -50 to 50 |
 | Talk enabled | switch | `audio.talk_enable` | ON, OFF |
+| Microphone | switch | `audio.mic_enable` | ON, OFF (the capture opens at start: takes effect at the next restart) |
 | Image flip, Image mirror | switch | `image.flip`, `image.mirror` | ON, OFF (vertical, horizontal; saved on the camera; flip and mirror checked on a 1080p on 2026-11-24, the switches themselves not yet) |
 | Beep | button | `audio.out_test` | PRESS |
 | Day/night state | sensor | `night.state` | day, night |

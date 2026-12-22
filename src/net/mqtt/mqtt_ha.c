@@ -71,6 +71,7 @@ static const ent_t g_ent[] = {
     { "osd_timestamp",    "OSD timestamp",    "switch", "osd.enabled",       NULL, 0, 0, NULL, NULL, CTL | F_PERSIST | F_BOOL | F_OPT },
     { "osd_text",         "OSD custom text",  "text",   "osd.text",          NULL, 0, 0, NULL, NULL, CTL | F_PERSIST | F_OPT },
     { "osd_tz",           "OSD timezone",     "select", "osd.tz",            "system,utc,europe-brussels,europe-london,america-newyork,america-losangeles,asia-tokyo,australia-sydney", 0, 0, NULL, NULL, CTL | F_PERSIST | F_OPT },
+    { "mic",              "Microphone",       "switch", "audio.mic_enable",  NULL, 0, 0, NULL, NULL, CTL | F_PERSIST | F_BOOL },
 };
 #define N_ENT (sizeof(g_ent) / sizeof(g_ent[0]))
 

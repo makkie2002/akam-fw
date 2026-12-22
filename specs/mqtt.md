@@ -91,6 +91,7 @@ every `interval` seconds.
 | `volume` | number | `audio.out_volume` | 0 to 100 (%) | no (RAM) |
 | `brightness`, `contrast`, `saturation`, `sharpness` | number | `isp.*` | -50 to 50 | no (RAM) |
 | `talk` | switch | `audio.talk_enable` | ON, OFF | yes |
+| `mic` | switch | `audio.mic_enable` | ON, OFF (applies at restart: the capture device is opened at start) | yes |
 | `beep` | button | `audio.out_test` | PRESS | no |
 | `night_state` | sensor | `night.state` | day, night | |
 | `clock_set` | binary sensor (diagnostic) | `sys.time_set` | ON when the clock is believable | |

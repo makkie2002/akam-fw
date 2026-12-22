@@ -24,7 +24,7 @@ static kv_t g_kv[] = {
     { "sys.mem_free", "20480" }, { "sys.temp", "unknown" }, { "video.fps_actual", "149" }, { "video.bitrate", "1500" },
     { "net.mac", "aa:bb:cc:dd:ee:0f" }, { "image.flip", "0" }, { "image.mirror", "1" }, { "isp.wdr", "90" }, { "isp.nr2", "0" },
     { "motion.active", "0" }, { "motion.dir", "none" }, { "motion.heading", "-1" }, { "motion.angle", "-1" }, { "motion.dist", "-1" },
-    { "osd.enabled", "0" }, { "osd.text", "CAM" }, { "osd.tz", "system" },
+    { "osd.enabled", "0" }, { "osd.text", "CAM" }, { "osd.tz", "system" }, { "audio.mic_enable", "0" },
 };
 #define NKV (sizeof(g_kv) / sizeof(g_kv[0]))
 
@@ -387,6 +387,7 @@ static const cmd_t k_cmds[] = {
     { "osd_timestamp", "on", 0, 0, 0, 0 },
     { "osd_text", "HELLO", 1, "osd.text", "HELLO", 1 }, { "osd_text", "HELLO WORLD", 1, "osd.text", "HELLO WORLD", 1 },
     { "osd_tz", "utc", 1, "osd.tz", "utc", 1 }, { "osd_tz", "mars", 0, 0, 0, 0 },
+    { "mic", "ON", 1, "audio.mic_enable", "1", 1 }, { "mic", "OFF", 1, "audio.mic_enable", "0", 1 }, { "mic", "on", 0, 0, 0, 0 },
 };
 
 static int cmd(mqtt_ha_t *h, const char *id, const char *payload, int retained)
