@@ -1,5 +1,7 @@
 # Akam: take back full control of your cameras
 
+> **Fork note (makkie2002/akam-fw):** the default branch `main` here is based on upstream `dev` and adds an OSD overlay (date/time + custom text, top-left) for the LSC Indoor 1080p, with Home Assistant entities for the OSD and the Microphone. See [docs/fork-lsc-1080p-osd.md](docs/fork-lsc-1080p-osd.md). Everything below is upstream Akam documentation.
+
 [![Firmware](https://img.shields.io/github/v/release/Foohx/akam-fw?filter=firmware*&display_name=release&label=release)](https://github.com/Foohx/akam-fw/releases?q=firmware&expanded=true)
 [![Assistant](https://img.shields.io/github/v/release/Foohx/akam-fw?filter=assistant*&display_name=release&label=release)](https://github.com/Foohx/akam-fw/releases?q=assistant&expanded=true)
 [![CI](https://github.com/Foohx/akam-fw/actions/workflows/ci.yml/badge.svg?branch=dev&event=push)](https://github.com/Foohx/akam-fw/actions/workflows/ci.yml)
