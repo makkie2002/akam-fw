@@ -10,7 +10,7 @@ setup currently running on the camera, not an upstream contribution.
 
 | Branch | Content | Status |
 |---|---|---|
-| `feat/mqtt-mic-switch` | OSD overlay + HA entities for it + Microphone HA switch | **Flashed on the camera** (image below); this fork's default branch |
+| `feat/osd-mqtt-mic` | OSD overlay + HA entities for it + Microphone HA switch | **Flashed on the camera** (image below); this fork's default branch |
 
 Earlier experiments (OSD in four corners, a web settings GUI on port 8080,
 `night.ir_led=on`, and the same OSD without the Microphone switch) were
@@ -51,7 +51,7 @@ Pre-existing upstream entities are unchanged. Added on this fork:
 | OSD timestamp | switch | `osd.enabled` | |
 | OSD custom text | text | `osd.text` | |
 | OSD timezone | select | `osd.tz` | same preset list as above |
-| Microphone | switch | `audio.mic_enable` | `feat/mqtt-mic-switch` only; capture opens at start, so it takes effect at the next restart |
+| Microphone | switch | `audio.mic_enable` | on this branch only; capture opens at start, so it takes effect at the next restart |
 
 The OSD entities are `F_OPT`: published only when the camera answers the
 rows, so models without `osd.*` (the 2K) get none of them. The shared MQTT
@@ -190,7 +190,8 @@ returns to the flashed firmware unconditionally. Warnings from practice:
 
 ## Currently flashed image (this camera)
 
-- Source: branch `feat/mqtt-mic-switch`, commit `024c2e2`
+- Source: branch `feat/osd-mqtt-mic` (formerly `feat/mqtt-mic-switch`),
+  OSD/MQTT commits `b2e3752`/`d9644a1`/`0765959`, Microphone switch `024c2e2`
   (OSD overlay + HA entities + Microphone switch, on `feat/osd-timestamp`).
 - Image: `ak_rtsp_firmware_20261222_231414.squashfs`,
   sha256 `ec3e12aa1c65c126ecc83f19ef01576fca96987dc9e55a8f26599f19a4803435`,
